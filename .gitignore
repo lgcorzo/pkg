@@ -24,3 +24,6 @@ config.json
 *.prof
 *.pprof
 .claude/worktrees/
+.code-review-graph/
+graphify-out/
+*.log
