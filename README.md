@@ -1,4 +1,4 @@
-Maintained fork of [minio/pkg](https://github.com/minio/pkg). It applies security patches and maintenance fixes on top of upstream. Part of the [Dark Gravity](https://github.com/lgcorzo/rust_CACD_autonomous_factory) factory. License: Apache-2.0.
+Maintained fork of [minio/pkg](https://github.com/minio/pkg). It applies security patches and maintenance fixes on top of upstream. Part of the [Dark Gravity](https://github.com/lgcorzo/rust_CACD_autonomous_factory) factory. License: AGPL-3.0.
 
 # Sovereign pkg (`@lgcorzo/pkg`)
 
