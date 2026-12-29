@@ -28,7 +28,7 @@ require (
 	go.etcd.io/etcd/client/v3 v3.6.12
 	go.yaml.in/yaml/v3 v3.0.5
 	golang.org/x/crypto v0.61.0
-	golang.org/x/oauth2 v0.37.0
+	golang.org/x/oauth2 v0.38.0
 	golang.org/x/sys v0.51.0
 )
 
