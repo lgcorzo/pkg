@@ -48,54 +48,20 @@ This repository is maintained as an active, sovereign fork under **[@lgcorzo](ht
 1. **Full Supply-Chain Autonomy:** Zero reliance on upstream breaking license changes, unannounced deprecations, or sudden repository archivals. Every dependency in `@lgcorzo/pkg` is controlled, audited, and built from source.
 2. **Dark Gravity Factory Core Integration:** Powers autonomous AI agents, high-throughput distributed object storage, cryptographic key distribution, and enterprise security policies across the Dark Gravity AI pipeline.
 3. **Compliance & Security:** Guarantees full alignment with regulatory standards including the EU AI Act, SOC 2 Type II, ISO 25059, and strict zero-CVE SLAs through automated vulnerability scanning (`govulncheck`) and continuous static analysis.
-4. **Ecosystem Interoperability:** Native, seamless integration across all 38 repositories in the `@lgcorzo` sovereign ecosystem without module path collisions or upstream dependency rot.
+4. **Ecosystem Interoperability:** Native, seamless integration across the `@lgcorzo` Sovereign Storage & Dark Gravity ecosystem without module path collisions or upstream dependency rot.
 
 ---
 
-## Sovereign MinIO Ecosystem (38 Repositories)
+<!--DG:ECOSYSTEM-POINTER-->
+## Dark Gravity & Sovereign Storage Ecosystem
 
-The table below outlines the 38 interconnected repositories comprising the `@lgcorzo` sovereign architecture:
+This repository is an actively maintained component of the **@lgcorzo Sovereign Storage & Dark Gravity Portfolio** (`63` public repositories: `61` active + `2` archived; `22` non-fork + `41` forks, with `lgcorzo/kes` archived `FROZEN_READONLY`).
 
-| Category | Repository | Sovereign Role |
-| :--- | :--- | :--- |
-| **Core Storage & Control** | `lgcorzo/minio` | Distributed High-Performance Object Storage Server |
-| | `lgcorzo/mc` | MinIO Client Command-Line Interface |
-| | `lgcorzo/kes` | Key Encryption Service for Cloud-Native KMS Integration |
-| | `lgcorzo/operator` | Kubernetes Operator for MinIO Clusters |
-| | `lgcorzo/directpv` | Direct-Attached Storage CSI Driver for Kubernetes |
-| | `lgcorzo/console` | Web-Based Graphical User Interface for MinIO |
-| **SDKs & Utility Primitives** | `lgcorzo/pkg` | Common Go Utility Packages & Shared Primitives |
-| | `lgcorzo/madmin-go` | MinIO Administrative API Client SDK |
-| | `lgcorzo/minio-go` | Official MinIO Go Client SDK |
-| | `lgcorzo/kms-go` | Go Client for MinIO KMS Integration |
-| **Hardware & SIMD Acceleration** | `lgcorzo/sha256-simd` | SIMD-Accelerated SHA-256 Hashing Engine |
-| | `lgcorzo/simdjson-go` | High-Throughput SIMD JSON Parser for Go |
-| | `lgcorzo/blake2b-simd` | SIMD-Accelerated BLAKE2b Cryptographic Hash |
-| | `lgcorzo/highwayhash` | High-Speed HighwayHash Implementation |
-| | `lgcorzo/dchest-siphash` | Fast SipHash Routines |
-| **Networking & Middleware** | `lgcorzo/mux` | High-Performance HTTP Request Router |
-| | `lgcorzo/certgen` | Zero-Dependency TLS Certificate Generator |
-| | `lgcorzo/sio` | Super Encryption IO Primitive for Go Writers/Readers |
-| | `lgcorzo/zip` | Streaming ZIP Archive Reader and Writer |
-| | `lgcorzo/dsync` | Distributed Mutual Exclusion Synchronization Lock Engine |
-| | `lgcorzo/dnscache` | Thread-Safe DNS Resolution Caching Layer |
-| | `lgcorzo/event` | Event Notification System Primitives |
-| | `lgcorzo/color` | Terminal ANSI Coloring and Formatting Engine |
-| | `lgcorzo/parquet-go` | Parquet File Format Processing Utilities |
-| **Deployment & Observability** | `lgcorzo/sidekick` | High-Availability Load Balancer & Sidecar Proxy |
-| | `lgcorzo/warp` | S3 Performance Benchmarking Suite |
-| | `lgcorzo/minio-hs` | MinIO Storage Extensions & Diagnostics Tooling |
-| | `lgcorzo/doctor` | Cluster Health Diagnostic & Telemetry Inspector |
-| | `lgcorzo/subnet` | Enterprise Support Portal & Diagnostics Integration |
-| | `lgcorzo/licverifier` | Cryptographic License Verification Routines |
-| **Auxiliary Libraries** | `lgcorzo/aistor-extensions` | Sovereign Extensions for AI Storage Pipelines |
-| | `lgcorzo/crypto` | Shared Cryptographic Utility Primitives |
-| | `lgcorzo/csv` | Streaming CSV Processing Primitives |
-| | `lgcorzo/filepath` | Cross-Platform Path Handling Utilities |
-| | `lgcorzo/mountinfo` | OS Mount Point Inspector |
-| | `lgcorzo/readpass` | Terminal Password & Secret Masking Helper |
-| | `lgcorzo/terminal` | Cross-Platform Terminal Capability Routines |
-| | `lgcorzo/wildcard-matching` | Extended String Pattern Evaluation Routines |
+Rather than duplicating the full multi-repository catalog inside each fork, the canonical, CI-verified repository map and fork governance policy are maintained in one place:
+- **Canonical Repository Map**: <https://lgcorzo.github.io/REPOSITORIES.md>
+- **Fork Governance & Policy**: <https://lgcorzo.github.io/fork-policy.html>
+- **Unified Ecosystem Portal**: <https://lgcorzo.github.io/start-here/>
+<!--/DG:ECOSYSTEM-POINTER-->
 
 ---
 
